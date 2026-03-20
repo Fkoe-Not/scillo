@@ -1,0 +1,22 @@
+#!/bin/bash
+# postinstall script - runs after pkg installation on macOS
+
+OBS_PLUGIN_DIR="$HOME/Library/Application Support/obs-studio/plugins/schillo"
+SYSTEM_OBS="/Applications/OBS.app"
+
+echo "✝ Schillo - Post-installation..."
+
+# Créer le dossier de données utilisateur si nécessaire
+mkdir -p "$OBS_PLUGIN_DIR/bible_data"
+
+echo "✓ Installation terminée!"
+echo ""
+echo "Prochaines étapes:"
+echo "1. Redémarrer OBS Studio"
+echo "2. Outils → Schillo — Affichage Biblique"
+echo "3. Ajouter Source Navigateur → http://127.0.0.1:9876"
+echo ""
+echo "Pour télécharger les Bibles:"
+echo "  python3 /Library/Application\\ Support/obs-studio/plugins/schillo/download_bibles.py"
+
+exit 0

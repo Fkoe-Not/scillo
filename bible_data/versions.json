@@ -1,0 +1,38 @@
+[
+  {
+    "id":       "LSG",
+    "name":     "Louis Segond 1910",
+    "language": "fr",
+    "file":     "lsg.json"
+  },
+  {
+    "id":       "NEG",
+    "name":     "Nouvelle Édition de Genève 1979",
+    "language": "fr",
+    "file":     "neg.json"
+  },
+  {
+    "id":       "SG21",
+    "name":     "Segond 21",
+    "language": "fr",
+    "file":     "sg21.json"
+  },
+  {
+    "id":       "KJV",
+    "name":     "King James Version",
+    "language": "en",
+    "file":     "kjv.json"
+  },
+  {
+    "id":       "NIV",
+    "name":     "New International Version",
+    "language": "en",
+    "file":     "niv.json"
+  },
+  {
+    "id":       "NBS",
+    "name":     "Nouvelle Bible Segond",
+    "language": "fr",
+    "file":     "nbs.json"
+  }
+]

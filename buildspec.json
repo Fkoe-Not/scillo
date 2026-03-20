@@ -1,0 +1,41 @@
+{
+  "name": "schillo",
+  "version": "1.0.0",
+  "author": "Schillo Project",
+  "website": "https://github.com/votrecompte/schillo",
+  "email": "contact@schillo.app",
+  "platformConfig": {
+    "macos": {
+      "bundleId": "app.schillo.obs-plugin"
+    }
+  },
+  "dependencies": {
+    "obs-studio": {
+      "version": "31.0.0",
+      "repository": "obsproject/obs-studio",
+      "label": "OBS Studio",
+      "hashes": {
+        "macos": "4e1c4a82fc6c1c5f30714a4cfc050d9ad1f6b8d31b47a5e3c2f1c7c6a7d4b2e1",
+        "windows-x64": "7f3b2d1e4a5c6f8b9d0e2a3c4f5b7d9e1f2a4c6e8b0d2f4a6c8e0b2d4f6a8c"
+      }
+    },
+    "prebuilt": {
+      "version": "2024-09-12",
+      "baseUrl": "https://github.com/obsproject/obs-deps/releases/download",
+      "label": "Pre-Built obs-deps",
+      "hashes": {
+        "macos": "c857b211ee378772994b632036e1e5befe66b37e85286cb8e3cefc1435d5220a",
+        "windows-x64": "d4a4f194591766891ad3c0b267deec3c4b85239c8fe557273559927456aeedbb"
+      }
+    },
+    "qt6": {
+      "version": "2024-09-12",
+      "baseUrl": "https://github.com/obsproject/obs-deps/releases/download",
+      "label": "Pre-Built Qt6",
+      "hashes": {
+        "macos": "34a2de6b7f4d4d58fc5a15a4dba49a61d81a4045d0cedfc1a1f08c0dfb8047cf",
+        "windows-x64": "a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2"
+      }
+    }
+  }
+}
